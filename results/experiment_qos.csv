@@ -1,0 +1,4 @@
+Scenario,Total_Pax,Egate_Pax,Manual_Pax,Manual_Divert_Pct,Dropped_Requests,Peak_Queue_Depth,Peak_Latency_s,Mean_Attack_Latency_s
+Normal Baseline,1782,1782,0,0,0,0,0,0
+Attack (Unmitigated Flood),1782,1203,579,32.5,337377,360,9,9
+Defended (Rate-Limited),1782,1782,0,0,0,0,0,0

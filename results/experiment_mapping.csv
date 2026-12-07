@@ -1,0 +1,8 @@
+Defence_Switch,Target_ATT_CK,D3FEND_Technique,NIST_CSF,Config_Parameter
+userTraining,T1566.001 (Initial Access),User Training / Email Analysis,Protect,"P.def.trainingPFactor, DetectUp"
+mfa,T1078 (Persistence / Accounts),Multi-factor Authentication,Protect,"P.def.mfaP"
+segmentation,T1021 (Lateral Movement),Network Isolation,Protect,"P.def.fwHopP, Detect"
+honeytokens,T1213 (Collection),Decoy Object (Honeytokens),Detect,"P.def.honeyDetect"
+egressFilter,T1041 (Exfiltration),Outbound Traffic Filtering,Detect / Respond,"P.def.egressPFactor, Detect"
+msgAuth,T1565.002 (Gate Manipulation),Message Authentication (Signed Credentials),Protect,"P.forgeProbB vs acceptProbA"
+rateLimit,T1499 (Gate DoS),Inbound Traffic Filtering (Rate Limiting),Respond / Recover,"P.qos.perSourceCap"

@@ -1,0 +1,8 @@
+D3FEND_Defence,Target_ATT_CK,NIST_CSF,SuccessRate_Pct,Success_Reduction_Pts,DetectionRate_Pct,Detection_Increase_Pts,SysA_FakePasses,Rank_By_SuccessReduction,SysA_ExpectedRecs,SysB_ExpectedRecs,SysA_MarginalReducPct,SysB_MarginalReducPct
+User Training,T1566.001 (Initial Access),Protect,33.3,27.9,57.5,20.6,6.8,5,9958,1738,44.1,46.4
+Multi-Factor Authentication,T1078 (Persistence / Accounts),Protect,21.4,39.8,27.9,-9,4.36,3,6508,1134,63.5,65
+Network Segmentation,T1021 (Lateral Movement),Protect,1.9,59.3,93.8,56.9,0.4,1,588,99,96.7,97
+Honeytokens / Decoy Records,T1213 (Collection),Detect,23.1,38.1,75.6,38.7,12.9,4,6695,1209,62.4,62.7
+Outbound Egress Filtering,T1041 (Exfiltration),Detect / Respond,18.2,43,77.8,40.9,12.52,2,5365,946,69.9,70.8
+Message Authentication (Signed Gates),T1565.002 (Gate Manipulation),Protect,61.2,0,36.9,0,0.28,6,17824,3243,0,0
+Inbound Rate Limiting,T1499 (Gate DoS),Respond / Recover,61.2,0,36.9,0,12.35,7,17824,3243,0,0

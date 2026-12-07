@@ -1,0 +1,10 @@
+Preset,Defences_Active,Target_Step,SysA_Success_Pct,SysA_Success_CI95,SysB_Success_Pct,SysB_Success_CI95,SysA_Detect_Pct,SysA_Detect_CI95,SysB_Detect_Pct,SysB_Detect_CI95,SysA_Dwell_h,SysB_Dwell_h,SysA_RecsOnBreach,SysB_RecsOnBreach,Rec_Reduction_Pct,SysA_ItemsOnBreach,SysB_ItemsOnBreach,Item_Reduction_Pct,SysA_FakePasses,SysB_FakePasses,SysA_ExpectedRecs,SysB_ExpectedRecs
+none,0,Baseline (None),61.2,3.02,61.2,3.02,36.9,2.99,36.9,2.99,49.7,49.7,29124,5300,81.8,116496,10599,90.9,12.35,0.28,17824,3243
+training_only,1,T1566 (Initial Access),33.3,2.92,33.3,2.92,57.5,3.06,57.5,3.06,42,42,29903,5220,82.5,119611,10440,91.3,6.8,0.15,9958,1738
+mfa_only,1,T1078 (Persistence),21.4,2.54,21.4,2.54,27.9,2.78,27.9,2.78,45.5,45.5,30412,5299,82.6,121648,10597,91.3,4.36,0.11,6508,1134
+segmentation_only,1,T1021 (Lateral Move),1.9,0.85,1.9,0.85,93.8,1.49,93.8,1.49,38.4,38.4,30923,5204,83.2,123693,10408,91.6,0.4,0.01,588,99
+honeytokens_only,1,T1213 (Collection),23.1,2.61,23.1,2.61,75.6,2.66,75.6,2.66,47.4,47.4,28983,5235,81.9,115933,10470,91,12.9,0.29,6695,1209
+egress_only,1,T1041 (Exfiltration),18.2,2.39,18.2,2.39,77.8,2.58,77.8,2.58,53.3,53.3,29476,5197,82.4,117903,10393,91.2,12.52,0.25,5365,946
+msgauth_only,1,T1565.002 (Gate Spoof),61.2,3.02,61.2,3.02,36.9,2.99,36.9,2.99,49.7,49.7,29124,5300,81.8,116496,10599,90.9,0.28,0.28,17824,3243
+ratelimit_only,1,T1499 (Gate DoS),61.2,3.02,61.2,3.02,36.9,2.99,36.9,2.99,49.7,49.7,29124,5300,81.8,116496,10599,90.9,12.35,0.28,17824,3243
+all,7,All 7 D3FEND Controls,0,0,0,0,67.2,2.91,67.2,2.91,34.7,34.7,0,0,0,0,0,0,0,0,0,0
