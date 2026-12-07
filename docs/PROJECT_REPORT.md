@@ -2,8 +2,7 @@
 
 **Comparing a centralised biometric database with a DigiYatra-style self-sovereign identity design under the same advanced persistent threat**
 
-Major Project-I (PRJ3908) · Department of Computer Science & Engineering · BML Munjal University, Gurugram · 2026
-Team: Rishabh Yadav, Divisha Goel, Isha Arjaria, Ashwika Sharma · Mentor: Dr. Abhishek Jain
+December 2026
 
 ---
 
